@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Car Reservation</title>
+    <link rel="stylesheet" href="customerCss.css">
+</head>
+
+<body>
+
+    <input type="checkbox" id="toggle-nav" hidden>
+    <label for="toggle-nav" class="toggle-btn">☰</label>
+
+    <div id="nav">
+        <label id="logo"><img src="pictures/logo kachow.webp"></label>
+        <a href="#"><button id="first" class="heada">Reservation</button></a>
+        <a href="#"><button class="heada">Payment</button></a>
+        <a href="#"><button class="heada">Maintenance</button></a>
+        <a href="#"><button class="heada">Inventory</button></a>
+        <a href="#"><button class="heada">Security</button></a>
+    </div>
+
+    <div id="main">
+
+        <div id="body">
+
+            <div id="head">
+                <a href="reservation-sedan.html"><button id="sedan" class="headb"></button></a>
+                <a href="reservation-suv.html"><button id="suv" class="headb"></button></a>
+                <a href="#"><button id="pick-up" class="headb"></button></a>
+                <a href="#"><button id="van" class="headb"></button></a>
+                <a href="#"><button id="sports-car" class="headb"></button></a>
+            </div>
+        </div>
+
+        <div id="register">
+
+            <div id="rules">
+
+                <h1>RULES</h1>
+
+                <ul>
+
+                    <li>At least College Graduate</li>
+                    <li>With Latin Honors</li>
+                    <li>5years Experience</li>
+                    <li>Mestiza na Chinita</li>
+                    <li>Short Haired na naka Glasses</li>
+
+                </ul>
+
+                <h1>Mission and Vision</h1>
+
+                <ul>
+
+                    <li>The Kachow! shall enforce the law, prevent and control crimes, <br>
+                        maintain peace and order, and ensure public safety and <br>
+                        internal security with the active support of the community.</li><br>
+                    <li>Imploring the aid of the Almighty, by 2030, We shall be a highly capable, <br>
+                        effective and credible police service working in partnership with a responsive community <br>
+                        towards the attainment of a safer place to live, and work.</li>
+
+                </ul>
+
+            </div>
+
+            <label class="regLeybel" for="Name">Name</label><br>
+            <input class="regInput" type="text" name="Name" id="Name"><br>
+            <label class="regLeybel" for="Age"><b>Age</b></label><br>
+            <input class="regInput" type="number" name="Age" id="Age"><br>
+            <label class="regLeybel" for="Address"><b>Address</b></label><br>
+            <input class="regInput" type="text" name="Address" id="Address"><br>
+            <label class="regLeybel" for="Contact-Number"><b>Contact Number</b></label><br>
+            <input class="regInput" type="text" name="Contact-Number" id="Contact-Number"><br>
+            <label id="fileLeybel1" for="idPic"><b>License Picture</b></label><br>
+            <input class="regFile" type="file" name="idPic" id="idPic"><br>
+            <label id="fileLeybel2" for="Pic"><b>Selfie with License (nakadila)</b></label><br>
+            <input class="regFile" type="file" name="Pic" id="Pic"><br>
+            <a href="paymentPage.html"><button id="butun"><b>Proceed to Payment</b></button></a>
+
+        </div>
+
+        <div id="modal">
+
+            <img id="imahe" src="pictures/sedan-vid.gif"><br><br>
+            <label for="" id="name"><b>Sedan</b></label><br><br><br>
+            <label class="info"><b>Brand: Missubibi</b></label><br>
+            <label class="info"><b>Model: Chelsea</b></label><br>
+            <label class="info"><b>Mileage: 92,547km</b></label><br>
+            <label class="info"><b>Gasoline: Diesel 2L</b></label><br>
+            <label class="info"><b>Price/Day: Php 5,000</b></label><br><br>
+
+        </div>
+    </div>
+    </div>
+
+</body>
+
+</html>

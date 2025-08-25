@@ -1,0 +1,241 @@
+html,
+body {
+    height: 100%;
+    margin: 0;
+    font-family: sans-serif;
+}
+
+/* Body */
+body {
+    display: flex;
+}
+
+/* Navigation (Nasa gilid) */
+#nav {
+    background-color: #143d60;
+    width: 15%;
+    height: 100%;
+    box-sizing: border-box;
+    transition: transform 0.3s ease, width 0.3s ease, padding 0.3s ease, border 0.3s ease;
+    overflow: hidden;
+}
+
+/* Hide sidebar if checkbox is unchecked */
+#toggle-nav:not(:checked)~#nav {
+    transform: translateX(-100%);
+    width: 0;
+    padding: 0;
+    border: none;
+}
+
+/* Nakacheck */
+#toggle-nav:checked+.toggle-btn {
+
+    top: 5px;
+    transform: translateX(340%);
+
+}
+
+/* Kapag nakacheck animation Main */
+#toggle-nav:checked~#main {
+
+    background-size: 111%;
+    transition: margin-left 0.3s ease;
+
+}
+
+
+/* Main Section */
+#main {
+    background-color: #efefef;
+    width: 100%;
+    transition: margin-left 0.3s ease;
+    background-image: url("pictures/main bg.png");
+    background-size: 100%;
+}
+
+/* Top Part */
+#head {
+    width: 100%;
+    background-color: #ef9651;
+    border-bottom-left-radius: 15px;
+    border-bottom-right-radius: 15px;
+}
+
+/* Buttons ng Nav */
+.heada {
+
+    font-family: montserrat;
+    font-size: 25px;
+    color: #efefef;
+    width: 100%;
+    padding-top: 12.5px;
+    padding-bottom: 12.5px;
+    background-color: transparent;
+    border-bottom: 2px solid #ef9651;
+    border-right: none;
+    border-left: none;
+    border-top: none;
+    cursor: pointer;
+}
+
+/* Self Explanatory */
+.heada:hover {
+
+    transform: translateY(-5px);
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+    background-color: #efefef;
+    color: #143d60;
+
+}
+
+/* Basta Line sa Nav */
+#first {
+
+    border-top: 2px solid #ef9651;
+    background-color: #efefef;
+    color: #143d60;
+
+}
+
+
+/* Buttons sa Head */
+.headb {
+    display: inline-block;
+    margin-left: 11%;
+    font-size: 20px;
+    height: 90px;
+    width: 90px;
+    border: none;
+    background-size: 100%;
+    background-position: center;
+    background-color: transparent;
+    cursor: pointer;
+}
+
+#sedan {
+
+    background-image: url("pictures/sedan-hover.webp");
+    transform: translateY(-5px);
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+    background-color: #d27f40;
+    border-radius: 25px;
+
+}
+
+#suv {
+
+    background-image: url("pictures/suv.webp");
+
+}
+
+#pick-up {
+
+    background-image: url("pictures/pickup.webp");
+
+}
+
+#van {
+
+    background-image: url("pictures/van.webp");
+
+}
+
+#sports-car {
+
+    background-image: url("pictures/sports-car.png");
+
+}
+
+#van:hover {
+
+    background-image: url("pictures/van-hover.png");
+
+}
+
+#sports-car:hover {
+
+    background-image: url("pictures/sports-car-hover.png");
+
+}
+
+#suv:hover {
+
+    background-image: url("pictures/suv-hover.webp");
+
+}
+
+#pick-up:hover {
+
+    background-image: url("pictures/pick-up-hover.webp");
+
+}
+
+#sedan:hover,
+#suv:hover,
+#pick-up:hover,
+#van:hover,
+#sports-car:hover {
+
+    transform: translateY(-5px);
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+    background-color: #d27f40;
+    border-radius: 25px;
+
+}
+
+/* Mga buttons yun sa Head yung kotse */
+
+
+/* Eto naman sa main yung mga kotse */
+.headc {
+    border-radius: 25px;
+    width: 205px;
+    height: 205px;
+    margin-left: 13%;
+    margin-top: 50px;
+    margin-bottom: 20px;
+    cursor: pointer;
+    border: 3px solid #efefef;
+    background-color: #ec9e62;
+    font: montserrat;
+    font-size: medium;
+}
+
+.headc:hover {
+
+    transform: translateY(-5px);
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+    background-color: #d27f40;
+    border-radius: 25px;
+
+
+}
+
+.lahat {
+    width: 100%;
+    height: 100px;
+    object-fit: cover;
+}
+
+/* Eto yung button nung navigation */
+.toggle-btn {
+    position: absolute;
+    top: 20px;
+    left: 10px;
+    background-color: transparent;
+    color: white;
+    padding: 10px;
+    cursor: pointer;
+    z-index: 10;
+    border-radius: 4px;
+    transition: transform 0.2s ease, width 0.3s ease, padding 0.3s ease, border 0.3s ease;
+}
+
+.toggle-btn:hover {
+
+    color: black;
+    transform: translateY(-5px);
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+    cursor: pointer;
+}
